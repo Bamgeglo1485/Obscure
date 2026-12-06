@@ -18,15 +18,14 @@
     zombificationResistanceCoefficient: 0.55
   - type: Edible
     requiresSpecialDigestion: true
-  - type: SolutionContainerManager
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Fiber
+        Quantity: 30
+  - type: SolutionManager
     solutions:
-      food:
-        maxVol: 30
-        reagents:
-        - ReagentId: Fiber
-          Quantity: 30
-      stain:
-        maxVol: 5
+    - SolutionStain
   - type: Tag
     tags:
     - ClothMade

@@ -1,7 +1,7 @@
 # Chat window radio wrap (prefix and postfix)
-chat-radio-message-wrap = [color={ $color }]{ $channel } [bold]{ $name }[/bold] { $verb }, [font={ $fontType } size={ $fontSize }]"{ $message }"[/font][/color]
-chat-radio-message-wrap-bold = [color={ $color }]{ $channel } [bold]{ $name }[/bold] { $verb }, [font={ $fontType } size={ $fontSize }][bold]"{ $message }"[/bold][/font][/color]
-examine-headset-default-channel = Канал по умолчанию этой гарнитуры [color={ $color }]{ $channel }[/color].
+chat-radio-message-wrap = [radiochannel="{$protoID}"]{ $channel } [bold]{ $name }[/bold] { $verb }, [font={ $fontType } size={ $fontSize }]"{ $message }"[/font][/radiochannel]
+chat-radio-message-wrap-bold = [radiochannel="{$protoID}"]{ $channel } [bold]{ $name }[/bold] { $verb }, [font={ $fontType } size={ $fontSize }][bold]"{ $message }"[/bold][/font][/radiochannel]
+examine-headset-default-channel = Канал по умолчанию этой гарнитуры [radiochannel="{$protoID}"]{ $channel }[/radiochannel].
 chat-radio-common = Общий
 chat-radio-centcom = Центком
 chat-radio-command = Командный

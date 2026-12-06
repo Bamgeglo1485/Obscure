@@ -12,9 +12,9 @@
     - map: ["computerLayerKeyboard"]
       state: generic_keyboard
     - map: ["computerLayerScreen"]
-      state: actcomp
+      state: rdcomp
     - map: ["computerLayerKeys"]
-      state: act_key
+      state: rd_key
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
       state: generic_panel_open
   - type: ResearchClient
