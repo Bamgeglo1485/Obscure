@@ -12,10 +12,10 @@
   - type: Stainable
     clothingVisuals:
       outerClothing:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: outerclothing
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: outerclothing
   - type: SolutionManager
     solutions:
@@ -45,10 +45,10 @@
   - type: Stainable
     clothingVisuals:
       outerClothing:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: suitblood
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: suitbloodicon
   - type: StainBlocker
     slots: [INNERCLOTHING, FEET, GLOVES]
@@ -77,7 +77,8 @@
     - 0,0,1,2
   - type: Storage
     grid:
-    - 0,0,2,1
+    - 0,0,1,1 # funky storage edits Start
+    - 3,0,4,1 #funk end
     maxItemSize: Small
   - type: ContainerContainer
     containers:
@@ -92,10 +93,10 @@
   - type: Stainable
     clothingVisuals:
       outerClothing:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: coatblood
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: coatbloodicon
 
 - type: entity
@@ -138,10 +139,10 @@
   - type: Stainable
     clothingVisuals:
       outerClothing:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: outerclothing
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: outerclothing
 
 - type: entity

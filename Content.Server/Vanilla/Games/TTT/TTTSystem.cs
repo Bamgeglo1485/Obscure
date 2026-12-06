@@ -48,9 +48,10 @@ public sealed partial class TTTSystem : SharedTTTSystem
 
     private void OnRuleShutDown(EntityUid uid, TTTRuleComponent component, ComponentShutdown args)
     {
-        GameOver(component);
+        SaveKarma();
         _currentrule = null;
     }
+
     #region  connecting
     private void OnTTTJoinRequest(TPMeToTTTEvent msg, EntitySessionEventArgs args)
     {

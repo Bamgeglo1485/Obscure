@@ -11,12 +11,11 @@
   - ChiefMedicalOfficerOuterClothing # Obscure fuck funky sprites
 #  - ChiefMedicalOfficerNeck funky - no more capes for non-militant command
   - ChiefMedicalOfficerShoes
-  - Pager
   - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
-  - ChiefMedicalOfficerJobTrinkets # Funky uncommented
+#  - ChiefMedicalOfficerJobTrinkets
   - GroupSpeciesBreathToolMedical
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -31,7 +30,6 @@
   - MedicalDoctorOuterClothing # Obscure fuck funky sprites
   - MedicalShoes
   - MedicalDoctorPDA
-  - Pager
   - Glasses
   - AssistiveItems
   - SurvivalMedical
@@ -47,7 +45,6 @@
   - MedicalInternJumpsuit # Obscure fuck funky sprites
   - MedicalDoctorHead # Obscure fuck funky sprites
   - MedicalBackpack
-  - Pager
   - Glasses
   - AssistiveItems
   - SurvivalMedical
@@ -66,7 +63,6 @@
   - ChemistBackpack
   - ChemistOuterClothing # Obscure fuck funky sprites
   - FuChemistBoots # funky - previously MedicalShoes
-  - Pager
   - Glasses
   - AssistiveItems
   - SurvivalMedical
@@ -85,7 +81,6 @@
   - MedicalBackpack
   - ParamedicOuterClothing
   - ParamedicShoes
-  - Pager
   - Glasses
   - AssistiveItems
   - SurvivalMedical

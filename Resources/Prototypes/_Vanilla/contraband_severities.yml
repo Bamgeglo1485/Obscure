@@ -659,3 +659,11 @@
   - type: Contraband
     severity: GrandTheft
     allowedDepartments: [ Command ]
+
+- type: entity
+  id: BaseServiceContraband
+  parent: BaseRestrictedContraband
+  abstract: true
+  components:
+  - type: Contraband
+    allowedDepartments: [ Service ]

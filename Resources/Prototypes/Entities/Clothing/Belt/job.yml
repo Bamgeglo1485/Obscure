@@ -43,6 +43,7 @@
       - TrayScanner
       - GasAnalyzer
       - HandLabeler
+      - TapeRoll
   - type: ItemMapper
     sprite: &BeltOverlay Vanilla/Clothing/Belt/belt_overlay.rsi # Rayten Resprites
     mapLayers:
@@ -421,9 +422,9 @@
       - MagazinePistol
       - MagazineMagnum
       - CombatKnife
-      - Truncheon
       - HandGrenade
       - Stunbaton
+      - Nightstick # Funky
       components:
       - FlashOnTrigger
       - SmokeOnTrigger
@@ -434,6 +435,7 @@
       - DoorRemote
       - Whistle
       - BalloonPopper
+      - TapeRoll
   - type: ItemMapper
     sprite: *BeltOverlay
     mapLayers:

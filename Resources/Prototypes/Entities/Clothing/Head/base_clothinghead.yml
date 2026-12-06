@@ -13,6 +13,16 @@
     storedRotation: -90
   - type: Edible
     requiresSpecialDigestion: true
+  - type: ContainerContainer # funky start
+    containers:
+      hidden_slot: !type:ContainerSlot
+  - type: ItemSlots
+    slots:
+      hidden_slot:
+        name: hidden_slot
+        whitelist:
+          tags:
+          - SurveillanceDevices # funky end
   - type: Solution
     solution:
       reagents:
@@ -26,10 +36,10 @@
   - type: Stainable
     clothingVisuals:
       head:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: helmetblood
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: helmetbloodicon
   - type: SolutionManager
     solutions:
@@ -212,10 +222,10 @@
   - type: Stainable
     clothingVisuals:
       head:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: helmetblood
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: helmetbloodicon
   - type: StainBlocker
     slots: [MASK]
@@ -320,8 +330,8 @@
   - type: Stainable
     clothingVisuals:
       head:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: helmetblood
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: helmetbloodicon

@@ -319,3 +319,13 @@ error.glsl
 
 # C# Dev Kit cache file
 *.lscache
+
+
+*.log
+*.trx
+
+ttt_karma.json
+# Local server data and test logs
+ttt_karma.json
+*.log
+*.trx

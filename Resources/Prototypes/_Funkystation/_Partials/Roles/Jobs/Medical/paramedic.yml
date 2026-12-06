@@ -1,0 +1,20 @@
+- type: job
+  id: Paramedic
+  requirements: !Clear
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 4h
+  - !type:RoleTimeRequirement
+    role: JobMedicalDoctor
+    time: 2h
+
+- type: startingGear
+  id: ParamedicGear
+  equipment:
+    ears: ClothingHeadsetParamedic
+    back: ClothingBackpackDuffelMedical
+
+- type: chameleonOutfit
+  id: ParamedicChameleonOutfit
+  equipment:
+    eyes: ClothingEyesGlassesCheapSunglasses

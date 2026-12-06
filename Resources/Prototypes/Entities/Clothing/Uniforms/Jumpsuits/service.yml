@@ -176,9 +176,9 @@
   description: Perfectly ironed, for well-prepared professionals.
   components:
   - type: Sprite
-    sprite: Vanilla/Clothing/Uniforms/Jumpsuit/tramdriver.rsi
+    sprite: Clothing/Uniforms/Jumpsuits/Service/tramdriver.rsi
   - type: Clothing
-    sprite: Vanilla/Clothing/Uniforms/Jumpsuit/tramdriver.rsi
+    sprite: Clothing/Uniforms/Jumpsuits/Service/tramdriver.rsi
 
 - type: entity
   parent: ClothingUniformBase

@@ -11,12 +11,22 @@
     layers:
     - state: icon
     - state: icon-leader
+    - state: icon-flash
+      visible: false
+      shader: unshaded
+      map: [ "light" ]
   - type: Clothing
     sprite: Vanilla/Objects/Clothing/Head/Hardsuits/ERThelmets/peacekeeper.rsi
     clothingVisuals:
       head:
       - state: off-equipped-HELMET
       - state: leader
+  - type: ToggleableVisuals
+    spriteLayer: light
+    clothingVisuals:
+      head:
+      - state: on-equipped-HELMET
+        shader: unshaded
 
 #ERT Medical Hardsuit
 - type: entity
@@ -30,12 +40,22 @@
     layers:
     - state: icon
     - state: icon-med
+    - state: icon-flash
+      visible: false
+      shader: unshaded
+      map: [ "light" ]
   - type: Clothing
     sprite: Vanilla/Objects/Clothing/Head/Hardsuits/ERThelmets/peacekeeper.rsi
     clothingVisuals:
       head:
       - state: off-equipped-HELMET
       - state: med
+  - type: ToggleableVisuals
+    spriteLayer: light
+    clothingVisuals:
+      head:
+      - state: on-equipped-HELMET
+        shader: unshaded
 
 #ERT Security Hardsuit
 - type: entity
@@ -46,8 +66,20 @@
   components:
   - type: Sprite
     sprite: Vanilla/Objects/Clothing/Head/Hardsuits/ERThelmets/peacekeeper.rsi
+    layers:
+    - state: icon
+    - state: icon-flash
+      visible: false
+      shader: unshaded
+      map: [ "light" ]
   - type: Clothing
     sprite: Vanilla/Objects/Clothing/Head/Hardsuits/ERThelmets/peacekeeper.rsi
+  - type: ToggleableVisuals
+    spriteLayer: light
+    clothingVisuals:
+      head:
+      - state: on-equipped-HELMET
+        shader: unshaded
 
 # ERT HARDSUITS /// SPLODER
 
@@ -60,7 +92,19 @@
   components:
   - type: Sprite
     sprite: Vanilla/Objects/Clothing/Head/Hardsuits/ERThelmets/sploder.rsi
+    layers:
+    - state: icon
+    - state: icon-flash
+      visible: false
+      shader: unshaded
+      map: [ "light" ]
   - type: Clothing
     sprite: Vanilla/Objects/Clothing/Head/Hardsuits/ERThelmets/sploder.rsi
   - type: PointLight
     color: white
+  - type: ToggleableVisuals
+    spriteLayer: light
+    clothingVisuals:
+      head:
+      - state: on-equipped-HELMET
+        shader: unshaded

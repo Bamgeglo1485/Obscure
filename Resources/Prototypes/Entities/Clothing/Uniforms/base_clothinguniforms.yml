@@ -1,6 +1,6 @@
 - type: entity
   abstract: true
-  parent: [SolutionFood, SolutionToolNormal, Clothing, BaseSlicingRefinable]
+  parent: [SolutionFood, SolutionToolNormal, Clothing, BaseSlicingRefinable, BaseStorageItem] # funky
   id: UnsensoredClothingUniformBase
   components:
   - type: Sprite
@@ -32,7 +32,7 @@
   - type: Stainable
     clothingVisuals:
       jumpsuit:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: uniformblood
     itemVisuals:
       left:
@@ -42,11 +42,26 @@
       - sprite: Effects/Stains/jumpsuit.rsi
         state: inhand-left
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: uniformbloodicon
   - type: SolutionManager
     solutions:
     - SolutionStain
+  - type: Storage # Funky
+    grid:
+    - 0,0,1,1
+  - type: ContainerContainer # funky start
+    containers:
+      hidden_slot: !type:ContainerSlot
+      storagebase: !type:Container
+        ents: [ ]
+  - type: ItemSlots
+    slots:
+      hidden_slot:
+        name: hidden_slot
+        whitelist:
+          tags:
+          - SurveillanceDevices # funky end
 
 - type: entity
   abstract: true
@@ -59,7 +74,7 @@
   - type: Stainable
     clothingVisuals:
       jumpsuit:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: uniformblood
     itemVisuals:
       left:
@@ -69,7 +84,7 @@
       - sprite: Effects/Stains/jumppskirt.rsi
         state: inhand-left
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: uniformbloodicon
 
 - type: entity
@@ -97,7 +112,7 @@
   - type: Stainable
     clothingVisuals:
       jumpsuit:
-      - sprite: _Funkystation/Effects/blood.rsi
+      - sprite: /Textures/_Funkystation/Effects/blood.rsi
         state: uniformblood
     itemVisuals:
       left:
@@ -107,7 +122,7 @@
       - sprite: Effects/Stains/jumpskirt.rsi
         state: inhand-left
     iconVisuals:
-    - sprite: _Funkystation/Effects/blood.rsi
+    - sprite: /Textures/_Funkystation/Effects/blood.rsi
       state: uniformbloodicon
 
 - type: entity

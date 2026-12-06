@@ -1,0 +1,12 @@
+- type: job
+  id: Janitor
+  supervisors: funky-job-supervisors-hd
+
+- type: startingGear
+  id: JanitorGear
+  equipment:
+    pocket2: PouchGeneric
+
+- type: startingGear
+  id: JanitorMaidGear
+  equipment:

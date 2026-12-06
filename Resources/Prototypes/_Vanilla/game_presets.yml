@@ -7,7 +7,6 @@
   showInVote: false
   rules:
   - TeamDeathMatch
-  - ArchonEventScheduler
   - DummyNonAntagChance
   - Diversionist
   - Traitor

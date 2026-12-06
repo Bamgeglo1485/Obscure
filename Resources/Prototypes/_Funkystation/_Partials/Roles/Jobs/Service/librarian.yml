@@ -1,0 +1,9 @@
+- type: job
+  id: Librarian
+  supervisors: funky-job-supervisors-hd
+
+- type: startingGear
+  id: LibrarianGear
+  equipment:
+    pocket2: HandLabeler
+    pocket1: PouchGeneric
