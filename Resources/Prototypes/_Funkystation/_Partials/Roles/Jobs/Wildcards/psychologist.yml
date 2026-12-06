@@ -1,0 +1,4 @@
+- type: startingGear
+  id: PsychologistGear
+  equipment:
+    pocket2: PouchMedical

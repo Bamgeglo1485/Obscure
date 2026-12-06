@@ -1,0 +1,12 @@
+- type: job
+  id: Clown
+  supervisors: funky-job-supervisors-hd
+
+- type: startingGear
+  id: ClownGear
+  equipment:
+
+- type: chameleonOutfit
+  id: ClownChameleonOutfit
+  equipment:
+    gloves: FuClothingHandsGlovesInsulsBudget

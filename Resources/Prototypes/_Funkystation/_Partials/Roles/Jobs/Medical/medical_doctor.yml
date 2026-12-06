@@ -1,0 +1,16 @@
+- type: job
+  id: MedicalDoctor
+  requirements: !Clear
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 4h
+
+- type: startingGear
+  id: DoctorGear
+  equipment:
+    pocket2: PouchMedical
+
+- type: chameleonOutfit
+  id: MedicalDoctorChameleonOutfit
+  equipment:
+    eyes: ClothingEyesGlassesCheapSunglasses

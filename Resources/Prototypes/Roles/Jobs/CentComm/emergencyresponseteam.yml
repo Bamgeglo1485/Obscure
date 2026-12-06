@@ -1,3 +1,4 @@
+# Leader
 - type: job
   id: ERTLeader
   name: job-name-ertleader
@@ -13,8 +14,7 @@
   - CentralCommand
   special:
   - !type:AddImplantSpecial
-    #implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-    implants: [ DeathRattleImplantCentcomm ] # Funky - Removed mindshields
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   parent: ERTLeaderGearEVA
@@ -79,6 +79,7 @@
     - MedkitCombatFilled # End of first line
     - GrenadeShrapnel
     - EmpGrenade
+    - Truncheon
     belt:
     - Truncheon
     - Handcuffs
@@ -115,8 +116,7 @@
     components:
     - type: BibleUser #Lets them heal with bibles
   - !type:AddImplantSpecial
-    #implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-    implants: [ DeathRattleImplantCentcomm ] # Funky - Removed mindshields
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   parent: ERTChaplainGearEVA
@@ -189,8 +189,7 @@
   - CentralCommand
   special:
   - !type:AddImplantSpecial
-    #implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-    implants: [ DeathRattleImplantCentcomm ] # Funky - Removed mindshields
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   parent: ERTEngineerGearEVA
@@ -283,8 +282,7 @@
   - CentralCommand
   special:
   - !type:AddImplantSpecial
-    #implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-    implants: [ DeathRattleImplantCentcomm ] # Funky - Removed mindshields
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   parent: ERTSecurityGearEVA
@@ -373,23 +371,23 @@
     - GrenadeBlast
     - GrenadeBlast
     - GrenadeBlast
+    - GrenadeFlash
+    - GrenadeFlash # End of first line
+    - GrenadeEMP
+    - GrenadeEMP
+    - GrenadeEMP
     - MagazinePistol
-    - MedkitCombatFilled # End of first line
-    - GrenadeEMP
-    - GrenadeEMP
-    - GrenadeEMP
-    - GrenadeFlash
-    - GrenadeFlash
-    - GrenadeFlash
-    - MagazinePistol
+    - Truncheon
     belt:
     - Truncheon
     - Handcuffs
     - Handcuffs
     - CrowbarRed
+    - EmergencyMedipen
     - WeaponPistolMk58
     - MagazinePistol
-    - EmergencyMedipen
+    - MagazinePistol
+    - MedkitCombatFilled
 
 - type: startingGear
   parent: ERTSecurityGearEVA
@@ -402,15 +400,14 @@
     - ExGrenade
     - SmokeGrenade
     - EmpGrenade
-    - HoloprojectorSecurity
     - TelescopicShield
-    - TelescopicShield
-    - TelescopicShield
-    - MedkitCombatFilled # End of first line
+    - TelescopicShield # End of first line
+    - MedkitCombatFilled
     - MagazinePistolSubMachineGunTopMounted
     - MagazinePistolSubMachineGunTopMounted
     - MagazinePistolSubMachineGunTopMounted
     - MagazinePistolSubMachineGunTopMounted
+    - Truncheon
     belt:
     - Truncheon
     - Handcuffs
@@ -419,6 +416,7 @@
     - WeaponPistolMk58
     - MagazinePistol
     - EmergencyMedipen
+    - HoloprojectorSecurity
 
 - type: startingGear
   parent: ERTSecurityGearEVA
@@ -433,10 +431,10 @@
     - BoxShotgunSlug
     - BoxShotgunIncendiary
     - MedkitCombatFilled # End of first line
-    - SmokeGrenade
     - ExGrenade
     - CableDetStack
     - BoxDetonator
+    - Truncheon
     belt:
     - Truncheon
     - Handcuffs
@@ -470,8 +468,7 @@
   - CentralCommand
   special:
   - !type:AddImplantSpecial
-    #implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-    implants: [ DeathRattleImplantCentcomm ] # Funky - Removed mindshields
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   parent: ERTMedicalGearEVA
@@ -536,6 +533,7 @@
     - MedkitCombatFilled
     - ClothingEyesGlassesChemical
     - ChemistryBottleOmnizine
+    - Truncheon
     belt:
     - Truncheon
     - Zipties
@@ -568,12 +566,9 @@
   - AllAccess
   access:
   - CentralCommand
-  #special:
-  #- !type:AddImplantSpecial
-  #  implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
   special:
   - !type:AddImplantSpecial
-    implants: [ DeathRattleImplantCentcomm ] # Funky - Removed mindshields
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   parent: ERTJanitorGearEVA

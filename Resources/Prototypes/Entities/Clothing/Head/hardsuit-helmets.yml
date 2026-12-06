@@ -708,3 +708,18 @@
     color: "#f4ffad"
     radius: 5
     energy: 2
+
+
+# Hardsuit welding visor action, Funky
+- type: entity
+  parent: BaseAction
+  id: ActionToggleHelmetVisor
+  name: Toggle Visor
+  description: Flips the helmet visor up or down.
+  components:
+  - type: Sprite
+    sprite: Clothing/Head/Welding/welding.rsi
+    layers:
+    - state: icon
+  - type: InstantAction
+    event: !type:ToggleHelmetVisorEvent

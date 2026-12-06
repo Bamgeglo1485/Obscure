@@ -116,7 +116,7 @@ public abstract partial class SharedMicroHIDSystem : EntitySystem
         if (!msg.StartCharge)
             StopShooting(weaponUid, chargedcomp, user);
 
-        if (Battery.GetCharge(weaponUid) < chargedcomp.EnergyPerShoot)
+        if (Battery.GetCharge(weaponUid).Charge < chargedcomp.EnergyPerShoot)
             return;
 
         if (msg.StartCharge)

@@ -17,7 +17,7 @@
   id: DiversionistObjectiveGroupState
   weights:
     DieObjective: 1.0
-    HijackShuttleObjective: 0.7
+#    HijackShuttleObjective: 0.7
 
 # Traitor
 

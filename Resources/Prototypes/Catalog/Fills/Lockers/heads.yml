@@ -48,7 +48,7 @@
     - id: RubberStampCaptain
     - id: SpaceCash1000
     - id: WeaponDisabler
-    - id: ClothingEyesGlassesCommand
+    #- id: ClothingEyesGlassesCommand
     - id: OrganSkeletonPersonHead # A skull to accompany your skeleton crew
       conditions:
       - !type:PlayerCountCondition
@@ -325,7 +325,7 @@
 
 # No hardsuit table
 - type: entityTable
-  id: LockerFillHeadOfSecurityNoHardsuit
+  id: LockerFillHeadOfSecurityNoHardsuit # TODO: Make separate prototypes for the Commandant lockers, deprecate this, and revert all changes
   table: !type:AllSelector
     children:
     - id: WeaponEnergyMagnum
@@ -334,7 +334,7 @@
     - id: CigarGoldCase
       prob: 0.50
     - id: ClothingBeltSecurityFilled
-    - id: ClothingEyesGlassesSecurity
+    #- id: ClothingEyesGlassesSecurity # Funky - Removing HUDs
     - id: ClothingHeadsetAltSecurity
     - id: ClothingOuterCoatHoSTrench
     - id: ClothingShoesBootsJack

@@ -79,9 +79,13 @@
     visuals:
       enum.HolidayVisuals.Holiday:
         base:
-          festive: { state: christmaslamp }
+          festive:
+            sprite: Objects/Misc/Lights/lamp.rsi
+            state: christmaslamp
         light:
-          festive: { state: christmaslamp-on }
+          festive:
+            sprite: Objects/Misc/Lights/lamp.rsi
+            state: christmaslamp-on
 
 - type: entity
   name: banana lamp

@@ -1,3 +1,4 @@
+# Miscellaneous
 - type: loadoutGroup
   id: Glasses
   name: loadout-group-glasses
@@ -149,13 +150,11 @@
   - CaptainOuterClothing
   - CaptainWintercoat
 
-# Funky uncommented, added whistle
-- type: loadoutGroup
-  id: CaptainJobTrinkets
-  name: loadout-group-jobtrinkets
-  minLimit: 0
-  loadouts:
-  - CommandWhistle
+#- type: loadoutGroup
+#  id: CaptainJobTrinkets
+#  name: loadout-group-jobtrinkets
+#  minLimit: 0
+#  loadouts: []
 
 - type: loadoutGroup
   id: HoPHead
@@ -195,13 +194,11 @@
   loadouts:
   - HoPWintercoat
 
-# Funky uncommented, added whistle
-- type: loadoutGroup
-  id: HoPJobTrinkets
-  name: loadout-group-jobtrinkets
-  minLimit: 0
-  loadouts:
-  - CommandWhistle
+#- type: loadoutGroup
+#  id: HoPJobTrinkets
+#  name: loadout-group-jobtrinkets
+#  minLimit: 0
+#  loadouts: []
 
 # Civilian
 - type: loadoutGroup
@@ -485,29 +482,15 @@
   minLimit: 0
   loadouts:
   - BotanistHead
-  - BotanistBandanaBlack
-  - BotanistBandanaBlue
-  - BotanistBandanaGold
-  - BotanistBandanaGreen
-  - BotanistBandanaRed
-  - BotanistBandanaSkull
-  - BotanistBandanaBrown
-#  - BotanistBandana
+  - BotanistBandana
 
 - type: loadoutGroup
   id: BotanistJumpsuit
   name: loadout-group-botanist-jumpsuit
   loadouts:
-  - FuBotanistShirtPants
-  - FuBotanistShirtPantsOveralls
-  - FuBotanistShirtPantsOverallsTurtle
-  - FuBotanistJumpsuit
-  - FuBotanistJumpsuitDirty
-  - FuBotanistJumperSkirt
-  - FuBotanistJumperSkirtTurtle
-#  - BotanistJumpsuit
-#  - BotanistJumpskirt
-#  - BotanistOveralls
+  - BotanistJumpsuit
+  - BotanistJumpskirt
+  - BotanistOveralls
 
 - type: loadoutGroup
   id: BotanistBackpack
@@ -739,13 +722,11 @@
   - BrownShoes
   - CargoWinterBoots
 
-# Funky uncommented, added whistle
-- type: loadoutGroup
-  id: QuartermasterJobTrinkets
-  name: loadout-group-jobtrinkets
-  minLimit: 0
-  loadouts:
-  - CommandWhistle
+#- type: loadoutGroup
+#  id: QuartermasterJobTrinkets
+#  name: loadout-group-jobtrinkets
+#  minLimit: 0
+#  loadouts:
 
 - type: loadoutGroup
   id: CargoTechnicianHead
@@ -864,13 +845,11 @@
   - BrownShoes
   - EngineeringWinterBoots
 
-# Funky uncommented, added whistle
-- type: loadoutGroup
-  id: ChiefEngineerJobTrinkets
-  name: loadout-group-jobtrinkets
-  minLimit: 0
-  loadouts:
-  - CommandWhistle
+#- type: loadoutGroup
+#  id: ChiefEngineerJobTrinkets
+#  name: loadout-group-jobtrinkets
+#  minLimit: 0
+#  loadouts:
 
 - type: loadoutGroup
   id: TechnicalAssistantJumpsuit
@@ -1027,13 +1006,11 @@
   - BrownShoes
   - ScienceWinterBoots
 
-# Funky uncommented, added whistle
-- type: loadoutGroup
-  id: ResearchDirectorJobTrinkets
-  name: loadout-group-jobtrinkets
-  minLimit: 0
-  loadouts:
-  - CommandWhistle
+#- type: loadoutGroup
+#  id: ResearchDirectorJobTrinkets
+#  name: loadout-group-jobtrinkets
+#  minLimit: 0
+#  loadouts:
 
 - type: loadoutGroup
   id: ScientistHead
@@ -1042,7 +1019,6 @@
   loadouts:
   - RoboticistCap
   - SkullBandana
-  - ScientistHardhatWhite # Funky
   - ScientificBeret
 
 - type: loadoutGroup
@@ -1166,7 +1142,6 @@
   loadouts:
   - HeadofSecurityCoat
   - HeadofSecurityWinterCoat
-  - ArmorVest
 
 - type: loadoutGroup
   id: HeadofSecurityJobTrinkets
@@ -1174,7 +1149,6 @@
   minLimit: 0
   loadouts:
   - SecStar
-  - SecurityWhistle # Funky
 
 - type: loadoutGroup
   id: WardenHead
@@ -1270,25 +1244,11 @@
   - SecurityWebbing
 
 - type: loadoutGroup
-  id: SecurityGloves
-  name: loadout-group-security-gloves
-  loadouts:
-  - BlackGloves
-  - WhiteGloves
-
-- type: loadoutGroup
-  id: SecurityNeck
-  name: loadout-group-security-neck
-  minLimit: 0
-  loadouts:
-  - MessTie
-
-- type: loadoutGroup
   id: SecurityOuterClothing
   name: loadout-group-security-outerclothing
   loadouts:
   - ArmorVest
-#  - ArmorVestSlim
+  - ArmorVestSlim
   - SecurityOfficerWintercoat
 
 - type: loadoutGroup
@@ -1351,12 +1311,6 @@
   minLimit: 0
   loadouts:
   - SecStar
-
-- type: loadoutGroup
-  id: SecurityCadetHat
-  name: loadout-group-security-cadet-hat
-  loadouts:
-  - CadetHat
 
 - type: loadoutGroup
   id: SecurityCadetJumpsuit

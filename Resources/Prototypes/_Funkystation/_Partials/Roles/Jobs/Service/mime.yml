@@ -1,0 +1,7 @@
+- type: job
+  id: Mime
+  supervisors: funky-job-supervisors-hd
+
+- type: startingGear
+  id: MimeGear
+  equipment:

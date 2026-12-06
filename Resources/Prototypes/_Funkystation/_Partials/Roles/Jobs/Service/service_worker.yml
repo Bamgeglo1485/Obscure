@@ -1,0 +1,10 @@
+- type: job
+  id: ServiceWorker
+  requirements: !Remove
+  supervisors: funky-job-supervisors-hd
+  extendedAccess: !Remove
+
+- type: startingGear
+  id: ServiceWorkerGear
+  equipment:
+    pocket2: PouchGeneric

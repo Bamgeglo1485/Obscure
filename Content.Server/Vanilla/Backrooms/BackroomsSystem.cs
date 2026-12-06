@@ -106,7 +106,7 @@ public sealed partial class BackroomsSystem : EntitySystem
             if (!TryComp(entity, out MetaDataComponent? metaData))
                 continue;
 
-            if (_container.IsEntityOrParentInContainer(entity, metaData, xform))
+            if (_container.IsEntityOrParentInContainer(entity, metaData))
                 continue;
 
             var prototypeId = metaData.EntityPrototype?.ID;
@@ -388,7 +388,7 @@ public sealed partial class BackroomsSystem : EntitySystem
 
         if (string.IsNullOrEmpty(ent.Comp.ClonePrototype))
             return;
-        
+
         var humans = new List<EntityUid>();
         var query = AllEntityQuery<HumanoidProfileComponent, TransformComponent, MetaDataComponent>();
 
